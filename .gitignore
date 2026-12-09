@@ -1,0 +1,12 @@
+# Hasil build dan konfigurasi lokal
+out/
+build/
+.gradle/
+.idea/
+*.iml
+
+# Berkas sementara dan kredensial
+*.log
+*.tmp
+local.properties
+.env
